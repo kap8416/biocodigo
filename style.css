@@ -101,7 +101,7 @@ img { max-width: 100%; display: block; }
 }
 
 .hero-image {
-  background: url('assets/hero.jpg') center center / cover no-repeat;
+  background: url('hero.jpg') center center / cover no-repeat;
 }
 
 .hero-overlay {
